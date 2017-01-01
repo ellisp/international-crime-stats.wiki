@@ -14,7 +14,7 @@ This project brings together a bunch of ad hoc analysis of international statist
 * UN data on homicides and suicides 
 
 ### Other indicators 
-* Small Arms Survey 2007, which appears to be the only source on civilian ownership of firearms.  The data has some [problems](sas-problems).
+* Small Arms Survey 2007, which appears to be the only source on civilian ownership of firearms.  The data has some [problems](https://github.com/ellisp/international-crime-stats/issues/2).
 * GNI, HDI, Inequality, sourced from the World Bank or WHO
 
 ### Concordances
