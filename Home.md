@@ -15,7 +15,7 @@ This project brings together a bunch of ad hoc analysis of international statist
 
 ### Other indicators 
 * Small Arms Survey 2007, which appears to be the only source on civilian ownership of firearms.  The data has some [problems](https://github.com/ellisp/international-crime-stats/issues/2).
-* GNI, HDI, Inequality, sourced from the World Bank or WHO
+* GNI, HDI, Inequality, etc sourced from the World Bank or WHO
 
 ### Concordances
 * the file ./data/conc_iso3166.csv is a hand-edited concordance from country names to ISO3166 two character and three character codes.  Country names include those used by the WHO database as well as the Small Arms Survey
