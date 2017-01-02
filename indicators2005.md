@@ -22,7 +22,7 @@ dim(indicators2005)
 datatable(indicators2005)
 ```
 
-![plot of chunk unnamed-chunk-1](figure/unnamed-chunk-1-1.png)
+![plot of chunk i2005ch1](figure/i2005ch1-1.png)
 
 The variables are
 
@@ -84,5 +84,5 @@ indicators2005 %>%
   ggpairs(mapping = ggplot2::aes(colour=worldbankincomegroup))
 ```
 
-![plot of chunk unnamed-chunk-3](figure/unnamed-chunk-3-1.png)
+![plot of chunk i2005ch3](figure/i2005ch3-1.png)
 
