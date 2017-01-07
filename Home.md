@@ -1,6 +1,6 @@
 Welcome to the international-crime-stats wiki!
 
-This project brings together a bunch of ad hoc analysis of international statistics about crime (ie country-level statistics about crime within countries; not about international crime per se).
+This project brings together a bunch of analysis of international statistics about crime (ie country-level statistics about crime within countries; not about international crime per se).
 
 ## Analysis
 
