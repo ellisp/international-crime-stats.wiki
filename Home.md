@@ -18,4 +18,4 @@ This project brings together a bunch of ad hoc analysis of international statist
 * [HDI](HDI) from the UNDP
 
 ### Concordances
-* the file ./data/conc_iso3166.csv is a hand-edited concordance from country names to ISO3166 two character and three character codes.  Country names include those used by the WHO database as well as the Small Arms Survey
+* the file [`./data/conc_iso3166.csv`](https://github.com/ellisp/international-crime-stats/blob/master/data/conc_iso3166.csv) is a hand-edited concordance from country names to ISO3166 two character and three character codes.  Country names include those used by the WHO database as well as the Small Arms Survey
