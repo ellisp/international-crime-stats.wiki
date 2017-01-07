@@ -16,7 +16,7 @@ This project brings together a bunch of analysis of international statistics abo
 
 ### Other indicators 
 * [Civilian ownership of firearms in 2007](sas_df2) from Small Arms Survey 2007, which appears to be the only source on civilian ownership of firearms.  The data has some [problems](https://github.com/ellisp/international-crime-stats/issues/2).
-* [GNI, Inequality, etc](indicators2005) sourced from the World Bank or WHO
+* [GNI, Inequality, and alcohol use](indicators2005) sourced from the World Bank or WHO
 * [HDI](HDI) from the UNDP
 
 ### Concordances
