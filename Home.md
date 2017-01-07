@@ -19,3 +19,5 @@ This project brings together a bunch of analysis of international statistics abo
 
 ### Concordances
 * the file [`./data/conc_iso3166.csv`](https://github.com/ellisp/international-crime-stats/blob/master/data/conc_iso3166.csv) is a hand-edited concordance from country names to ISO3166 two character and three character codes.  Country names include those used by the WHO database as well as the Small Arms Survey
+
+![firearms](https://www.google.co.nz/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwilu56G_K7RAhXDHJQKHSpTBqsQjRwIBw&url=http%3A%2F%2Fwww.hoovertactical.com%2F&psig=AFQjCNEMLBMUz-XhmKuNa8fjvGwLdeVjzw&ust=1483841920200783)
