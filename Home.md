@@ -2,6 +2,8 @@ Welcome to the international-crime-stats wiki!
 
 This project brings together a bunch of analysis of international statistics about crime (ie country-level statistics about crime within countries; not about international crime per se).
 
+![firearms](https://github.com/ellisp/international-crime-stats/blob/master/images/cash.jpg)
+
 ## Analysis
 
 *TODO - links to pages that explain analysis*
