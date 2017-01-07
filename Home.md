@@ -9,7 +9,7 @@ This project brings together a bunch of ad hoc analysis of international statist
 ## Data sources
 
 ### Crime data
-* [OECD assaults data](oecd_assaults0
+* [OECD assaults data](oecd_assaults)
 * UN data on homicides and suicides 
 
 ### Other indicators 
