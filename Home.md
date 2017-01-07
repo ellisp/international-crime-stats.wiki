@@ -9,12 +9,12 @@ This project brings together a bunch of ad hoc analysis of international statist
 ## Data sources
 
 ### Crime data
-* [OECD assaults data](oecd_assaults)
-* UN data on homicides and suicides 
+* OECD data on [death by assaults](oecd_assaults) and [suicides](suicide) - from the OECD Health Status database
+* UN data on [homicides](indicators2005) 
 
 ### Other indicators 
-* Small Arms Survey 2007, which appears to be the only source on civilian ownership of firearms.  The data has some [problems](https://github.com/ellisp/international-crime-stats/issues/2).
-* GNI, Inequality, etc sourced from the World Bank or WHO
+* [Civilian ownership of firearms in 2007](sas_df2) from Small Arms Survey 2007, which appears to be the only source on civilian ownership of firearms.  The data has some [problems](https://github.com/ellisp/international-crime-stats/issues/2).
+* [GNI, Inequality, etc](indicators2005) sourced from the World Bank or WHO
 * [HDI](HDI) from the UNDP
 
 ### Concordances
