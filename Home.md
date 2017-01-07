@@ -7,10 +7,9 @@ This project brings together a bunch of ad hoc analysis of international statist
 *TODO - links to pages that explain analysis*
 
 ## Data sources
-*TODO - each of these bullet points should have a link to a page with more detail on the data set, in particular the exact source and the name, dimensions and metadata of the final groomed versions as saved as ./data/*.rda files.*
 
 ### Crime data
-* OECD assaults data
+* [OECD assaults data](oecd_assaults0
 * UN data on homicides and suicides 
 
 ### Other indicators 
